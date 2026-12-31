@@ -1,0 +1,24 @@
+--This is my superstore example I've created here
+
+--Here I did a SQL query that orders the items by price
+
+SELECT item_name, price
+FROM superstore
+GROUP BY item_name;
+
+--Wrote a SQL query to help me find the average price of the items within the superstore
+
+SELECT AVG(price)
+FROM superstore;
+
+--I wrote a query to find the most expensive item in the category of "Kitchen Supplies".
+
+SELECT MAX(price), item_name
+FROM superstore
+WHERE category='Kitchen Supplies';
+
+--Here I wrote a query to see what items had an average rating greater than 4.5
+SELECT item_name, average_rating
+FROM superstore
+WHERE average_rating>4.5
+GROUP BY item_name;
